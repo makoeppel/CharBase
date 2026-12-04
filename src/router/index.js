@@ -7,6 +7,7 @@ const routes = [
   { path: '/meta-analyses', name: 'papers', component: () => import('@/views/PapersView.vue'), meta: { title: 'Meta-analyses' } },
   { path: '/meta-analyses/:id', name: 'paper', component: () => import('@/views/PaperView.vue'), meta: { title: 'Meta-analysis' } },
   { path: '/studies', name: 'studies', component: () => import('@/views/StudiesView.vue'), meta: { title: 'Primary studies' } },
+  { path: '/predict', name: 'predict', component: () => import('@/views/PredictView.vue'), meta: { title: 'Predict' } },
   { path: '/about', name: 'about', component: () => import('@/views/AboutView.vue'), meta: { title: 'About & data' } },
   { path: '/:pathMatch(.*)*', redirect: '/' },
 ]

@@ -54,6 +54,7 @@ const nav = [
   { to: '/map', label: 'Map', icon: 'mdi-map-marker-radius' },
   { to: '/meta-analyses', label: 'Meta-analyses', icon: 'mdi-book-open-variant' },
   { to: '/studies', label: 'Studies', icon: 'mdi-file-document-multiple' },
+  { to: '/predict', label: 'Predict', icon: 'mdi-chart-bell-curve' },
   { to: '/about', label: 'About & data', icon: 'mdi-information-outline' },
 ]
 </script>
