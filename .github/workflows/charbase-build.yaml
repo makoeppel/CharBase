@@ -1,9 +1,8 @@
-name: Build & Deploy CharBase (Vite/Vue)
+name: Build & Deploy (Vite/Vue)
 
 on:
   push:
-    branches: ["main", "dev"]
-  workflow_dispatch:
+    branches: [ "main" ] # 1. Listen to both branches
 
 concurrency:
   group: deploy-${{ github.ref }}
@@ -14,10 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+
     env:
       OUTPUT_DIR: dist
       CI: "true"
-      TARGET_DIR: ${{ github.ref_name == 'main' && '/var/www/charbase' || '/var/www/charbase-dev' }}
+      TARGET_DIR: ${{ github.ref_name == 'main' && '/var/www/charbase' }}
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -50,4 +51,4 @@ jobs:
           REMOTE_USER: deploy
           TARGET: ${{ env.TARGET_DIR }}
           SOURCE: ${{ env.OUTPUT_DIR }}/
-          ARGS: "-rlgoDzvc -i --delete"
+          ARGS: "-rltgoDz --delete"
