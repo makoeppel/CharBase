@@ -1,0 +1,29 @@
+{
+  "name": "charbase-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CharBase - explorer for biochar meta-analysis data (charbase.aira-holding.de)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data": "cd .. && python charbase/build/export_web.py"
+  },
+  "dependencies": {
+    "@fontsource/archivo-black": "^5.0.0",
+    "@fontsource/space-grotesk": "^5.0.0",
+    "@fontsource/space-mono": "^5.0.0",
+    "@mdi/font": "^7.4.47",
+    "chart.js": "^4.6.2",
+    "leaflet": "^1.9.4",
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.0",
+    "vuetify": "^3.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.0",
+    "vite": "^6.4.0",
+    "vite-plugin-vuetify": "^2.1.3"
+  }
+}

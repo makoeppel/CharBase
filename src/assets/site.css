@@ -1,0 +1,13 @@
+:root { --cb-ink: #1A1A1A; --cb-paper: #F2EADB; --cb-rose: #DA7C75; --cb-sand: #DEC593; --cb-navy: #26285A; }
+html, body, .v-application { font-family: 'Space Grotesk', system-ui, sans-serif !important; }
+.cb-display { font-family: 'Archivo Black', 'Space Grotesk', sans-serif; letter-spacing: -0.01em; line-height: 1.05; }
+.cb-mono, code, .cb-num { font-family: 'Space Mono', ui-monospace, monospace; }
+.cb-box { border: 2px solid var(--cb-ink); box-shadow: 4px 4px 0 var(--cb-ink); background: rgb(var(--v-theme-surface)); }
+.v-theme--dark .cb-box { border-color: var(--cb-paper); box-shadow: 4px 4px 0 var(--cb-paper); }
+.cb-box-flat { border: 2px solid var(--cb-ink); }
+.cb-kicker { font-family: 'Space Mono', monospace; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.08em; opacity: 0.75; }
+a { color: inherit; }
+.cb-link { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.leaflet-container { font-family: 'Space Grotesk', sans-serif; background: #e9e1d2; }
+.v-data-table th { font-weight: 700 !important; white-space: nowrap; }
+.cb-table td { font-size: 0.82rem; }
