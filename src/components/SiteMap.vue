@@ -21,10 +21,19 @@ function render() {
 }
 onMounted(() => {
   map = L.map(el.value, { worldCopyJump: true, minZoom: 1 }).setView([20, 10], 2)
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+
+  const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    maxZoom: 19,
+  })
+  const light = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-    subdomains: 'abcd', maxZoom: 12,
-  }).addTo(map)
+    subdomains: 'abcd', maxZoom: 19,
+  })
+
+  osm.addTo(map) // default layer
+  L.control.layers({ 'OpenStreetMap': osm, 'Light': light }, null, { position: 'topright' }).addTo(map)
+
   render()
 })
 watch(() => props.sites, render)
